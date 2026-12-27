@@ -1,0 +1,17 @@
+{
+  "_id": {
+    "$oid": "6720f3b891b2c3d4e5f60005"
+  },
+  "bookId": {
+    "$oid": "6720f3b891b2c3d4e5f60002"
+  },
+  "customerId": {
+    "$oid": "6720f3b891b2c3d4e5f60003"
+  },
+  "customerName": "Aigerim",
+  "rating": 5,
+  "text": "Rich and moving story.",
+  "createdAt": {
+    "$date": "2026-12-20T14:05:00Z"
+  }
+}
